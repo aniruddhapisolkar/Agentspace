@@ -183,7 +183,7 @@ $$\left(\frac13,\frac13,\frac13\right) \qquad f=\frac13$$
 
 The feasible set is the line obtained by intersecting the plane $x+y+z=1$ with the plane $x=y$, and $f$ is the squared distance from the origin. The point found is the orthogonal projection of the origin onto that line, so it is the global minimum.
 
-![Two planes intersecting in the feasible line, with the minimising point marked and the gradient of the objective drawn as a combination of the two constraint normals](svg/lagrange-multipliers-3.svg)
+![The two constraint normals drawn from a common origin, with the gradient of the objective lying along the first normal and no component along the second](svg/lagrange-multipliers-3.svg)
 
 ## The multiplier as a sensitivity
 

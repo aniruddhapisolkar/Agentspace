@@ -30,6 +30,6 @@
   <circle cx="148" cy="164" r="3.2" fill="#FFFFFF" stroke="#312F2F" stroke-width="1.5"/>
   <circle cx="208" cy="104" r="3.2" fill="#312F2F"/>
   <text x="216" y="95" font-size="10" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">(1,1) minimum</text>
-  <text x="138" y="179" font-size="10" fill="#312F2F" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">(0,0) saddle</text>
+  <text x="146" y="199" font-size="10" fill="#312F2F" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">(0,0) saddle</text>
   <text x="44" y="262" font-size="9.5" fill="#636060">level values c = −0.5, 0, 0.5, 1, 2, 3</text>
 </svg>

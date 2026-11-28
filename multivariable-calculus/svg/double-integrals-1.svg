@@ -32,5 +32,5 @@
   <text x="164" y="146" font-size="10" fill="#636060" text-anchor="middle"><tspan>Δx</tspan><tspan dy="3" font-size="7.5">i</tspan></text>
   <text x="140" y="75" font-size="10" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke"><tspan>R</tspan><tspan dy="3" font-size="7.5">ij</tspan></text>
   <text x="18" y="244" font-size="11" fill="#636060">R = [a, b] × [c, d]</text>
-  <text x="322" y="244" font-size="10" fill="#636060" text-anchor="end"><tspan>ΔA</tspan><tspan dy="3" font-size="7.5">ij</tspan><tspan> = Δx</tspan><tspan dy="3" font-size="7.5">i</tspan><tspan> Δy</tspan><tspan dy="3" font-size="7.5">j</tspan></text>
+  <text x="322" y="241" font-size="10" fill="#636060" text-anchor="end"><tspan>ΔA</tspan><tspan dy="3" font-size="7.5">ij</tspan><tspan> = Δx</tspan><tspan dy="3" font-size="7.5">i</tspan><tspan> Δy</tspan><tspan dy="3" font-size="7.5">j</tspan></text>
 </svg>

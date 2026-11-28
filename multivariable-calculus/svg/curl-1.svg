@@ -1,31 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="310" height="268" viewBox="0 0 310 268" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="272" viewBox="0 0 310 272" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
   <title id="fig-title">Circulation around a small rectangle</title>
   <desc id="fig-desc">A counterclockwise rectangle with field arrows on its edges, the top horizontal arrow stronger than the bottom and the right vertical arrow stronger than the left, so the net circulation is positive.</desc>
-  <rect width="310" height="268" fill="#FFFFFF"/>
-  <rect x="95" y="95" width="120" height="70" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.5"/>
-  <line x1="140" y1="157" x2="170" y2="157" stroke="#312F2F" stroke-width="2"/><path d="M 170 157 L 161.6 154.48 L 161.6 159.52 Z" fill="#312F2F" stroke="none"/>
-  <line x1="207" y1="152" x2="207" y2="120" stroke="#312F2F" stroke-width="2"/><path d="M 207 120 L 204.48 128.4 L 209.52 128.4 Z" fill="#312F2F" stroke="none"/>
-  <line x1="170" y1="103" x2="140" y2="103" stroke="#312F2F" stroke-width="2"/><path d="M 140 103 L 148.4 105.52 L 148.4 100.48 Z" fill="#312F2F" stroke="none"/>
-  <line x1="103" y1="110" x2="103" y2="142" stroke="#312F2F" stroke-width="2"/><path d="M 103 142 L 105.52 133.6 L 100.48 133.6 Z" fill="#312F2F" stroke="none"/>
-  <line x1="110" y1="179" x2="131" y2="179" stroke="#979797" stroke-width="1.25"/><path d="M 131 179 L 124.85 177.16 L 124.85 180.84 Z" fill="#979797" stroke="none"/>
-  <line x1="110" y1="81" x2="152" y2="81" stroke="#979797" stroke-width="1.25"/><path d="M 152 81 L 145.85 79.16 L 145.85 82.84 Z" fill="#979797" stroke="none"/>
-  <line x1="83" y1="145" x2="83" y2="123" stroke="#979797" stroke-width="1.25"/><path d="M 83 123 L 81.16 129.15 L 84.84 129.15 Z" fill="#979797" stroke="none"/>
-  <line x1="227" y1="145" x2="227" y2="105" stroke="#979797" stroke-width="1.25"/><path d="M 227 105 L 225.16 111.15 L 228.84 111.15 Z" fill="#979797" stroke="none"/>
-  <rect x="115" y="115" width="80" height="30" fill="none" stroke="#979797" stroke-width="0.85" stroke-dasharray="4 3"/>
-  <text x="136" y="182" font-size="8.5" fill="#636060">bottom</text>
-  <text x="157" y="84" font-size="8.5" fill="#636060">top</text>
-  <text x="99" y="161" font-size="8.5" fill="#636060">left</text>
-  <text x="211" y="161" font-size="8.5" fill="#636060" text-anchor="end">right</text>
-  <line x1="55" y1="228" x2="155" y2="228" stroke="#BEB8B7" stroke-width="0.85"/><path d="M 155 228 L 150.05 226.51 L 150.05 229.49 Z" fill="#BEB8B7" stroke="none"/>
-  <line x1="55" y1="228" x2="55" y2="150" stroke="#BEB8B7" stroke-width="0.85"/><path d="M 55 150 L 53.52 154.95 L 56.48 154.95 Z" fill="#BEB8B7" stroke="none"/>
-  <text x="157" y="232" font-size="10" fill="#636060">x</text>
-  <text x="50" y="148" font-size="10" fill="#636060">y</text>
-  <line x1="95" y1="199" x2="215" y2="199" stroke="#636060" stroke-width="0.85"/>
-  <line x1="95" y1="195" x2="95" y2="203" stroke="#636060" stroke-width="0.85"/>
-  <line x1="215" y1="195" x2="215" y2="203" stroke="#636060" stroke-width="0.85"/>
-  <text x="155" y="213" font-size="10" fill="#636060" text-anchor="middle">&#916;x</text>
-  <line x1="238" y1="95" x2="238" y2="165" stroke="#636060" stroke-width="0.85"/>
-  <line x1="234" y1="95" x2="242" y2="95" stroke="#636060" stroke-width="0.85"/>
-  <line x1="234" y1="165" x2="242" y2="165" stroke="#636060" stroke-width="0.85"/>
-  <text x="245" y="133" font-size="10" fill="#636060">&#916;y</text>
+  <rect width="310" height="272" fill="#FFFFFF"/>
+  <path d="M 108 88 L 212 88 L 212 158 L 108 158 Z" fill="none" stroke="#312F2F" stroke-width="1.5"/>
+  <line x1="120" y1="150" x2="186.7" y2="150" stroke="#636060" stroke-width="1.1"/><path d="M 190 150 L 184 153.48 L 184 146.52 Z" fill="#636060"/>
+  <line x1="200" y1="96" x2="134.18" y2="96" stroke="#312F2F" stroke-width="2"/><path d="M 130 96 L 137.6 91.59 L 137.6 100.41 Z" fill="#312F2F"/>
+  <line x1="114" y1="142" x2="114" y2="107.3" stroke="#636060" stroke-width="1.1"/><path d="M 114 104 L 117.48 110 L 110.52 110 Z" fill="#636060"/>
+  <line x1="206" y1="148" x2="206" y2="112.18" stroke="#312F2F" stroke-width="2"/><path d="M 206 108 L 210.41 115.6 L 201.59 115.6 Z" fill="#312F2F"/>
+  <line x1="108" y1="171" x2="108" y2="179" stroke="#979797" stroke-width="0.8"/><line x1="212" y1="171" x2="212" y2="179" stroke="#979797" stroke-width="0.8"/><line x1="108" y1="175" x2="212" y2="175" stroke="#979797" stroke-width="0.8"/><text x="160" y="187.5" font-size="10" fill="#979797" text-anchor="middle"></text>
+  <text x="160" y="180" font-size="10" fill="#636060" text-anchor="middle">&#916;x</text>
+  <line x1="236" y1="88" x2="228" y2="88" stroke="#979797" stroke-width="0.8"/><line x1="236" y1="158" x2="228" y2="158" stroke="#979797" stroke-width="0.8"/><line x1="232" y1="88" x2="232" y2="158" stroke="#979797" stroke-width="0.8"/><text x="223" y="122.65" font-size="-1" fill="#979797" text-anchor="middle"></text>
+  <text x="242" y="127" font-size="10" fill="#636060">&#916;y</text>
+  <text x="160" y="72" font-size="11" fill="#312F2F" text-anchor="middle">&#8750; F &#183; dr &gt; 0</text>
+  <line x1="40" y1="238" x2="92.42" y2="238" stroke="#BEB8B7" stroke-width="1"/><path d="M 96 238 L 89.5 241.77 L 89.5 234.23 Z" fill="#BEB8B7"/><line x1="40" y1="238" x2="40" y2="175.57" stroke="#BEB8B7" stroke-width="1"/><path d="M 40 172 L 43.77 178.5 L 36.23 178.5 Z" fill="#BEB8B7"/><text x="101" y="242" font-size="11" fill="#636060">x</text><text x="38" y="165" font-size="11" fill="#636060" text-anchor="end">y</text>
 </svg>

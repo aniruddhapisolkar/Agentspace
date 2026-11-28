@@ -42,8 +42,8 @@
   <text x="191.3" y="77.56" font-size="9.5" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">f(x) = x³</text>
   <text x="257.72" y="75.4" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">g(y) = y¹ᐟ³</text>
   <text x="188.6" y="117.52" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">f′(0) = 0</text>
-  <text x="253.4" y="155.32" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">vertical tangent:</text>
-  <text x="253.4" y="162.88" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">g not differentiable</text>
+  <text x="244" y="196" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">vertical tangent:</text>
+  <text x="244" y="206" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">g not differentiable</text>
   <line x1="194" y1="122" x2="194" y2="126" stroke="#312F2F" stroke-width="0.85"/>
   <text x="194" y="135" font-size="9.5" fill="#636060" text-anchor="middle">−1</text>
   <line x1="246" y1="178" x2="250" y2="178" stroke="#312F2F" stroke-width="0.85"/>

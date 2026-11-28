@@ -12,7 +12,7 @@
   <circle cx="260.07" cy="63.57" r="2.4" fill="#312F2F"/>
   <line x1="160" y1="164" x2="260.07" y2="63.57" stroke="#312F2F" stroke-width="1.5"/>
   <circle cx="160" cy="164" r="2.4" fill="#312F2F"/>
-  <line x1="160" y1="319" x2="160" y2="9" stroke="#BEB8B7" stroke-width="0.85"/><path d="M 160 9 L 158.51 13.95 L 161.49 13.95 Z" fill="#BEB8B7" stroke="none"/>
+  <line x1="160" y1="306" x2="160" y2="9" stroke="#BEB8B7" stroke-width="0.85"/><path d="M 160 9 L 158.51 13.95 L 161.49 13.95 Z" fill="#BEB8B7" stroke="none"/>
   <text x="155" y="34" font-size="11" fill="#636060" text-anchor="end">z</text>
   <text x="249.28" y="82.16" font-size="10" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">ρ = 2</text>
   <text x="170" y="177" font-size="10" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">φ = π/4</text>

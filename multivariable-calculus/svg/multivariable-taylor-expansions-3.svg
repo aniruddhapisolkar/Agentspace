@@ -1,58 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 340 170" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round" shape-rendering="geometricPrecision" text-rendering="optimizeLegibility">
-  <title id="fig-title">Three quadratic forms at a critical point</title>
-  <desc id="fig-desc">Level curves of x squared plus y squared (positive definite, local minimum), minus x squared minus y squared (negative definite, local maximum) and x squared minus y squared (indefinite, saddle), each with the origin marked. Arrows point in the direction of increase.</desc>
-  <rect width="340" height="170" fill="#FFFFFF" />
-  <rect x="12" y="14" width="92" height="92" fill="none" stroke="#F4EFEE" stroke-width="0.3" />
-  <line x1="14" y1="60" x2="102" y2="60" stroke="#BEB8B7" stroke-width="1" />
-  <line x1="58" y1="16" x2="58" y2="104" stroke="#BEB8B7" stroke-width="1" />
-  <circle cx="58" cy="60" r="10.64" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <circle cx="58" cy="60" r="19.76" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <circle cx="58" cy="60" r="28.88" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 74.37 43.63 L 68.72 46.67 L 71.33 49.28 Z" fill="#312F2F" stroke="none" />
-  <path d="M 41.63 43.63 L 44.3 48.59 L 46.59 46.3 Z" fill="#312F2F" stroke="none" />
-  <path d="M 41.63 76.37 L 46.59 73.7 L 44.3 71.41 Z" fill="#312F2F" stroke="none" />
-  <path d="M 74.37 76.37 L 71.7 71.41 L 69.41 73.7 Z" fill="#312F2F" stroke="none" />
-  <circle cx="58" cy="60" r="2.8" fill="#312F2F" />
-  <text x="58" y="126" font-size="12" fill="#636060" text-anchor="middle">x² + y²</text>
-  <text x="58" y="140" font-size="11" fill="#312F2F" text-anchor="middle" font-weight="400">positive definite</text>
-  <text x="58" y="152" font-size="11" fill="#636060" text-anchor="middle">local minimum</text>
-  <rect x="124" y="14" width="92" height="92" fill="none" stroke="#F4EFEE" stroke-width="0.3" />
-  <line x1="126" y1="60" x2="214" y2="60" stroke="#BEB8B7" stroke-width="1" />
-  <line x1="170" y1="16" x2="170" y2="104" stroke="#BEB8B7" stroke-width="1" />
-  <circle cx="170" cy="60" r="10.64" fill="none" stroke="#636060" stroke-width="1.25" />
-  <circle cx="170" cy="60" r="19.76" fill="none" stroke="#636060" stroke-width="1.25" />
-  <circle cx="170" cy="60" r="28.88" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 181.57 48.43 L 187.22 45.39 L 184.61 42.78 Z" fill="#636060" stroke="none" />
-  <path d="M 158.43 48.43 L 155.76 43.47 L 153.47 45.76 Z" fill="#636060" stroke="none" />
-  <path d="M 158.43 71.57 L 153.47 74.24 L 155.76 76.53 Z" fill="#636060" stroke="none" />
-  <path d="M 181.57 71.57 L 184.24 76.53 L 186.53 74.24 Z" fill="#636060" stroke="none" />
-  <circle cx="170" cy="60" r="2.8" fill="#312F2F" />
-  <text x="170" y="126" font-size="12" fill="#636060" text-anchor="middle">−x² − y²</text>
-  <text x="170" y="140" font-size="11" fill="#636060" text-anchor="middle" font-weight="400">negative definite</text>
-  <text x="170" y="152" font-size="11" fill="#636060" text-anchor="middle">local maximum</text>
-  <rect x="236" y="14" width="92" height="92" fill="none" stroke="#F4EFEE" stroke-width="0.3" />
-  <line x1="238" y1="60" x2="326" y2="60" stroke="#BEB8B7" stroke-width="1" />
-  <line x1="282" y1="16" x2="282" y2="104" stroke="#BEB8B7" stroke-width="1" />
-  <line x1="245.9" y1="96.1" x2="318.1" y2="23.9" stroke="#BEB8B7" stroke-width="1" stroke-dasharray="4 3" />
-  <line x1="245.9" y1="23.9" x2="318.1" y2="96.1" stroke="#BEB8B7" stroke-width="1" stroke-dasharray="4 3" />
-  <path d="M 315.51 90.82 L 313.82 88.97 L 312.23 87.21 L 310.74 85.54 L 309.33 83.95 L 308.02 82.44 L 306.79 81 C 304.41 78.19 302.51 75.79 300.96 73.64 C 299.41 71.49 298.22 69.61 297.33 67.87 C 296.44 66.13 295.85 64.54 295.5 63.01 C 295.15 61.48 295.08 60 295.25 58.5 C 295.42 57 295.84 55.48 296.54 53.83 C 297.24 52.18 298.22 50.42 299.53 48.43 C 300.84 46.44 302.48 44.24 304.56 41.68 C 306.64 39.12 309.15 36.22 312.23 32.79 C 313.257 31.647 314.383 30.413 315.51 29.18" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 248.49 90.82 L 250.18 88.97 L 251.77 87.21 L 253.26 85.54 L 254.67 83.95 L 255.98 82.44 L 257.21 81 C 259.59 78.19 261.49 75.79 263.04 73.64 C 264.59 71.49 265.78 69.61 266.67 67.87 C 267.56 66.13 268.15 64.54 268.5 63.01 C 268.85 61.48 268.92 60 268.75 58.5 C 268.58 57 268.16 55.48 267.46 53.83 C 266.76 52.18 265.78 50.42 264.47 48.43 C 263.16 46.44 261.52 44.24 259.44 41.68 C 257.36 39.12 254.85 36.22 251.77 32.79 C 250.743 31.647 249.617 30.413 248.49 29.18" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 251.18 26.49 L 253.03 28.18 L 254.79 29.77 L 256.46 31.26 L 258.05 32.67 L 259.56 33.98 L 261 35.21 C 263.81 37.59 266.21 39.49 268.36 41.04 C 270.51 42.59 272.39 43.78 274.13 44.67 C 275.87 45.56 277.46 46.15 278.99 46.5 C 280.52 46.85 282 46.92 283.5 46.75 C 285 46.58 286.52 46.16 288.17 45.46 C 289.82 44.76 291.58 43.78 293.57 42.47 C 295.56 41.16 297.76 39.52 300.32 37.44 C 302.88 35.36 305.78 32.85 309.21 29.77 C 310.353 28.743 311.587 27.617 312.82 26.49" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 251.18 93.51 L 253.03 91.82 L 254.79 90.23 L 256.46 88.74 L 258.05 87.33 L 259.56 86.02 L 261 84.79 C 263.81 82.41 266.21 80.51 268.36 78.96 C 270.51 77.41 272.39 76.22 274.13 75.33 C 275.87 74.44 277.46 73.85 278.99 73.5 C 280.52 73.15 282 73.08 283.5 73.25 C 285 73.42 286.52 73.84 288.17 74.54 C 289.82 75.24 291.58 76.22 293.57 77.53 C 295.56 78.84 297.76 80.48 300.32 82.56 C 302.88 84.64 305.78 87.15 309.21 90.23 C 310.353 91.257 311.587 92.383 312.82 93.51" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 315.68 85.93 L 314.27 84.06 L 312.95 82.27 L 311.74 80.55 L 310.62 78.9 L 309.6 77.31 L 308.66 75.77 C 306.87 72.74 305.6 70.03 304.75 67.45 C 303.9 64.87 303.5 62.44 303.5 60 C 303.5 57.56 303.9 55.13 304.75 52.55 C 305.6 49.97 306.87 47.26 308.66 44.23 L 309.6 42.69 L 310.62 41.1 L 311.74 39.45 L 312.95 37.73 L 314.27 35.94 L 315.68 34.07" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 248.32 85.93 L 249.73 84.06 L 251.05 82.27 L 252.26 80.55 L 253.38 78.9 L 254.4 77.31 L 255.34 75.77 C 257.13 72.74 258.4 70.03 259.25 67.45 C 260.1 64.87 260.5 62.44 260.5 60 C 260.5 57.56 260.1 55.13 259.25 52.55 C 258.4 49.97 257.13 47.26 255.34 44.23 L 254.4 42.69 L 253.38 41.1 L 252.26 39.45 L 251.05 37.73 L 249.73 35.94 L 248.32 34.07" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 256.07 26.32 L 257.94 27.73 L 259.73 29.05 L 261.45 30.26 L 263.1 31.38 L 264.69 32.4 L 266.23 33.34 C 269.26 35.13 271.97 36.4 274.55 37.25 C 277.13 38.1 279.56 38.5 282 38.5 C 284.44 38.5 286.87 38.1 289.45 37.25 C 292.03 36.4 294.74 35.13 297.77 33.34 L 299.31 32.4 L 300.9 31.38 L 302.55 30.26 L 304.27 29.05 L 306.06 27.73 L 307.93 26.32" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 256.07 93.68 L 257.94 92.27 L 259.73 90.95 L 261.45 89.74 L 263.1 88.62 L 264.69 87.6 L 266.23 86.66 C 269.26 84.87 271.97 83.6 274.55 82.75 C 277.13 81.9 279.56 81.5 282 81.5 C 284.44 81.5 286.87 81.9 289.45 82.75 C 292.03 83.6 294.74 84.87 297.77 86.66 L 299.31 87.6 L 300.9 88.62 L 302.55 89.74 L 304.27 90.95 L 306.06 92.27 L 307.93 93.68" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 315.99 80.1 C 313.81 76.32 312.08 72.79 311 69.5 C 309.92 66.21 309.4 63.1 309.4 60 C 309.4 56.9 309.92 53.79 311 50.5 C 312.08 47.21 313.81 43.68 315.99 39.9" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 248.01 80.1 C 250.19 76.32 251.92 72.79 253 69.5 C 254.08 66.21 254.6 63.1 254.6 60 C 254.6 56.9 254.08 53.79 253 50.5 C 251.92 47.21 250.19 43.68 248.01 39.9" fill="none" stroke="#312F2F" stroke-width="1.25" />
-  <path d="M 261.9 26.01 C 265.68 28.19 269.21 29.92 272.5 31 C 275.79 32.08 278.9 32.6 282 32.6 C 285.1 32.6 288.21 32.08 291.5 31 C 294.79 29.92 298.32 28.19 302.1 26.01" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 261.9 93.99 C 265.68 91.81 269.21 90.08 272.5 89 C 275.79 87.92 278.9 87.4 282 87.4 C 285.1 87.4 288.21 87.92 291.5 89 C 294.79 90.08 298.32 91.81 302.1 93.99" fill="none" stroke="#636060" stroke-width="1.25" />
-  <path d="M 305.68 60 L 299.53 58.16 L 299.53 61.84 Z" fill="#312F2F" stroke="none" />
-  <path d="M 258.32 60 L 263.72 61.62 L 263.72 58.38 Z" fill="#312F2F" stroke="none" />
-  <path d="M 282 36.32 L 280.38 41.72 L 283.62 41.72 Z" fill="#636060" stroke="none" />
-  <path d="M 282 83.68 L 283.62 78.28 L 280.38 78.28 Z" fill="#636060" stroke="none" />
-  <circle cx="282" cy="60" r="2.8" fill="#312F2F" />
-  <text x="282" y="126" font-size="12" fill="#636060" text-anchor="middle">x² − y²</text>
-  <text x="282" y="140" font-size="11" fill="#312F2F" text-anchor="middle" font-weight="400">indefinite</text>
-  <text x="282" y="152" font-size="11" fill="#636060" text-anchor="middle">saddle</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="152" viewBox="0 0 320 152" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">Three quadratic forms at a critical point</title>
+<desc id="fig-desc">Level curves of x squared plus y squared, minus x squared minus y squared and x squared minus y squared, each with the origin marked and arrows in the direction of increase.</desc>
+<line x1="23.91" y1="60" x2="108.09" y2="60" stroke="#BEB8B7" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="66" y1="102.09" x2="66" y2="17.91" stroke="#BEB8B7" stroke-width="0.9" stroke-linecap="round"/>
+<polyline points="46.41,65.09 45.8,61.22 46.1,56.33 47.14,52.65 48.86,49.24 53.76,43.88 57.43,41.66 61.1,40.36 66,39.76 69.67,40.1 73.35,41.14 76.76,42.86 82.12,47.76 84.34,51.43 85.64,55.1 86.24,60 85.9,63.67 84.86,67.35 83.14,70.76 78.24,76.12 74.57,78.34 70.9,79.64 66,80.24 62.33,79.9 58.65,78.86 55.24,77.14 49.88,72.24 47.66,68.57 46.41,65.09" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="39.06,68.04 37.99,62.45 37.99,57.55 39.06,51.96 41.32,46.53 44.72,41.63 48.55,37.96 52.53,35.32 57.43,33.23 62.33,32.13 68.45,31.99 74.04,33.06 79.47,35.32 84.37,38.72 88.04,42.55 90.68,46.53 92.77,51.43 93.87,56.33 94.01,62.45 92.94,68.04 90.68,73.47 87.28,78.37 83.45,82.04 79.47,84.68 74.57,86.77 69.67,87.87 63.55,88.01 57.96,86.94 52.53,84.68 47.63,81.28 43.96,77.45 41.32,73.47 39.06,68.04" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="32.94,68.84 31.87,62.45 32.14,55.1 33.61,48.98 36.38,42.86 40.29,37.42 45.19,32.84 51.31,29.1 57.43,26.87 64.78,25.8 70.9,26.14 77.02,27.61 83.14,30.38 88.58,34.29 93.16,39.19 96.9,45.31 99.13,51.43 100.2,58.78 99.86,64.9 98.39,71.02 95.62,77.14 91.71,82.58 86.81,87.16 80.69,90.9 74.57,93.13 68.45,94.13 61.1,93.86 54.98,92.39 48.86,89.62 43.42,85.71 38.84,80.81 35.39,75.29 32.94,68.84" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="79.39" y1="60" x2="73.85" y2="60" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="79.59,60 72.59,62.94 72.59,57.06 79.59,60" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="66" y1="46.61" x2="66" y2="52.15" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="66,46.41 68.94,53.41 63.06,53.41 66,46.41" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="52.61" y1="60" x2="58.15" y2="60" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="52.41,60 59.41,57.06 59.41,62.94 52.41,60" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="66" y1="73.39" x2="66" y2="67.85" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="66,73.59 63.06,66.59 68.94,66.59 66,73.59" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<circle cx="66" cy="60" r="2.4" fill="#312F2F"/>
+<text x="22" y="7" font-size="10" fill="#312F2F">(a)</text>
+<text x="66" y="126" font-size="10" fill="#636060" text-anchor="middle">minimum</text>
+<line x1="119.91" y1="60" x2="204.09" y2="60" stroke="#BEB8B7" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="162" y1="102.09" x2="162" y2="17.91" stroke="#BEB8B7" stroke-width="0.9" stroke-linecap="round"/>
+<polyline points="142.41,65.09 141.8,61.22 142.1,56.33 143.14,52.65 144.86,49.24 149.76,43.88 153.43,41.66 157.1,40.36 162,39.76 165.67,40.1 169.35,41.14 172.76,42.86 178.12,47.76 180.34,51.43 181.64,55.1 182.24,60 181.9,63.67 180.86,67.35 179.14,70.76 174.24,76.12 170.57,78.34 166.9,79.64 162,80.24 158.33,79.9 154.65,78.86 151.24,77.14 145.88,72.24 143.66,68.57 142.41,65.09" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="135.06,68.04 133.99,62.45 133.99,57.55 135.06,51.96 137.32,46.53 140.72,41.63 144.55,37.96 148.53,35.32 153.43,33.23 158.33,32.13 164.45,31.99 170.04,33.06 175.47,35.32 180.37,38.72 184.04,42.55 186.68,46.53 188.77,51.43 189.87,56.33 190.01,62.45 188.94,68.04 186.68,73.47 183.28,78.37 179.45,82.04 175.47,84.68 170.57,86.77 165.67,87.87 159.55,88.01 153.96,86.94 148.53,84.68 143.63,81.28 139.96,77.45 137.32,73.47 135.06,68.04" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="128.94,68.84 127.87,62.45 128.14,55.1 129.61,48.98 132.38,42.86 136.29,37.42 141.19,32.84 147.31,29.1 153.43,26.87 160.78,25.8 166.9,26.14 173.02,27.61 179.14,30.38 184.58,34.29 189.16,39.19 192.9,45.31 195.13,51.43 196.2,58.78 195.86,64.9 194.39,71.02 191.62,77.14 187.71,82.58 182.81,87.16 176.69,90.9 170.57,93.13 164.45,94.13 157.1,93.86 150.98,92.39 144.86,89.62 139.42,85.71 134.84,80.81 131.39,75.29 128.94,68.84" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="175.39" y1="60" x2="180.93" y2="60" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="175.19,60 182.19,57.06 182.19,62.94 175.19,60" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="162" y1="46.61" x2="162" y2="41.07" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="162,46.81 159.06,39.81 164.94,39.81 162,46.81" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="148.61" y1="60" x2="143.07" y2="60" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="148.81,60 141.81,62.94 141.81,57.06 148.81,60" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="162" y1="73.39" x2="162" y2="78.93" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="162,73.19 164.94,80.19 159.06,80.19 162,73.19" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<circle cx="162" cy="60" r="2.4" fill="#312F2F"/>
+<text x="118" y="7" font-size="10" fill="#312F2F">(b)</text>
+<text x="162" y="126" font-size="10" fill="#636060" text-anchor="middle">maximum</text>
+<line x1="215.91" y1="60" x2="300.09" y2="60" stroke="#BEB8B7" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="258" y1="102.09" x2="258" y2="17.91" stroke="#BEB8B7" stroke-width="0.9" stroke-linecap="round"/>
+<polyline points="227.53,102.85 235.96,97.32 244.53,93 251.88,90.74 258,90.12 264.12,90.74 271.47,93 280.04,97.32 288.47,102.85" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="288.47,17.15 280.04,22.68 271.47,27 264.12,29.26 258,29.88 251.88,29.26 244.53,27 235.96,22.68 227.53,17.15" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="220.63,102.85 233.51,92.23 243.31,85.59 250.65,82.2 258,80.95 265.35,82.2 272.69,85.59 282.49,92.23 295.37,102.85" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="295.37,17.15 282.49,27.77 272.69,34.41 265.35,37.8 258,39.05 250.65,37.8 243.31,34.41 233.51,27.77 220.63,17.15" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="216.9,102.85 233.51,87.31 244.53,78.1 251.88,73.56 258,72.09 264.12,73.56 271.47,78.1 282.49,87.31 299.1,102.85" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="299.1,17.15 282.49,32.69 271.47,41.9 264.12,46.44 258,47.91 251.88,46.44 244.53,41.9 233.51,32.69 216.9,17.15" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="215.15,18.9 230.69,35.51 239.9,46.53 244.44,53.88 245.91,60 244.44,66.12 239.9,73.47 230.69,84.49 215.15,101.1" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300.85,101.1 285.31,84.49 276.1,73.47 271.56,66.12 270.09,60 271.56,53.88 276.1,46.53 285.31,35.51 300.85,18.9" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="215.15,22.63 225.77,35.51 232.41,45.31 235.8,52.65 237.05,60 235.8,67.35 232.41,74.69 225.77,84.49 215.15,97.37" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300.85,97.37 290.23,84.49 283.59,74.69 280.2,67.35 278.95,60 280.2,52.65 283.59,45.31 290.23,35.51 300.85,22.63" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="215.15,29.53 220.68,37.96 225,46.53 227.26,53.88 227.88,60 227.26,66.12 225,73.47 220.68,82.04 215.15,90.47" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300.85,90.47 295.32,82.04 291,73.47 288.74,66.12 288.12,60 288.74,53.88 291,46.53 295.32,37.96 300.85,29.53" fill="none" stroke="#312F2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="275.22" y1="60" x2="269.68" y2="60" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="275.42,60 268.42,62.94 268.42,57.06 275.42,60" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="258" y1="42.78" x2="258" y2="48.32" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="258,42.58 260.94,49.58 255.06,49.58 258,42.58" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="240.78" y1="60" x2="246.32" y2="60" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="240.58,60 247.58,57.06 247.58,62.94 240.58,60" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<line x1="258" y1="77.22" x2="258" y2="71.68" stroke="#636060" stroke-width="1" stroke-linecap="round"/>
+<polygon points="258,77.42 255.06,70.42 260.94,70.42 258,77.42" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<circle cx="258" cy="60" r="2.4" fill="#312F2F"/>
+<text x="214" y="7" font-size="10" fill="#312F2F">(c)</text>
+<text x="258" y="126" font-size="10" fill="#636060" text-anchor="middle">saddle</text>
+<line x1="232.3" y1="85.7" x2="283.7" y2="34.3" stroke="#979797" stroke-width="0.8" stroke-dasharray="3 3" stroke-linecap="round"/>
+<line x1="232.3" y1="34.3" x2="283.7" y2="85.7" stroke="#979797" stroke-width="0.8" stroke-dasharray="3 3" stroke-linecap="round"/>
 </svg>

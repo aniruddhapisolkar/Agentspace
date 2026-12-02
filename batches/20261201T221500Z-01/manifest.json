@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "batch_id": "20261201T221500Z-01",
+  "repository": "aniruddhapisolkar/Agentspace",
+  "branch": "main",
+  "original_input": "SVG quality pass: bring every figure in multivariable-calculus/svg to the standard set by the Algebrica reference set (https://github.com/antoniolupetti/algebrica), checking geometry, labels and palette figure by figure.",
+  "created_utc": "2026-12-01T22:15:00Z",
+  "processing_order": [1],
+  "category_note": "Maintenance pass over the existing multivariable-calculus figures; no article text changes.",
+  "topics": [
+    {
+      "id": 1,
+      "topic": "Multivariable Calculus Figure Set",
+      "slug": "multivariable-calculus-figures",
+      "article": "multivariable-calculus/",
+      "writer": "UNCHANGED",
+      "illustrator": "ILLUSTRATED",
+      "reviewer": "PASSED",
+      "figures": [
+        "multivariable-calculus/svg/curl-1.svg",
+        "multivariable-calculus/svg/multivariable-extrema-and-saddle-points-1.svg",
+        "multivariable-calculus/svg/double-integrals-1.svg",
+        "multivariable-calculus/svg/tangent-planes-and-linear-approximations-4.svg",
+        "multivariable-calculus/svg/triple-integrals-3.svg",
+        "multivariable-calculus/svg/laplacian-1.svg"
+      ],
+      "notes": {
+        "illustrator": "All 73 figures rebuilt from a shared kit (tools/svgkit.py, tools/figures/) so that axes, arrowheads, labels and palette are drawn one way across the set. Fixed: the 3-D camera had a view normal that did not match its own screen basis, which hid whole quadrants of every graph surface; occlusion is now a sign crossing along the line of sight. Labels are placed from projected coordinates and clamped to the canvas. Several figures were re-laid out after inspection (triple-integrals-1/2/3, divergence-1, cylindrical-coordinates-2/3, laplacian-1/3, line-integrals-3, lagrange-multipliers-1, implicit-function-theorem-1, surface-integrals-2).",
+        "reviewer": "XML gate PASS (all 73 parse, viewBox, title and desc present, no external references). \"Occluded geometry\" gate added to tools/build.py (python3 tools/build.py --check) and passing. Visual inspection PASS at 2x and at 240 px reading width; one figure (flux-integrals-2) was re-rendered after an arrow-length fix."
+      }
+    }
+  ]
+}

@@ -1,36 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="300" viewBox="0 0 340 300" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
-  <title id="fig-title">A contraction map of an interval with its cobweb</title>
-  <desc id="fig-desc">The graph of a contraction G_x on the interval from b minus delta to b plus delta crosses the diagonal once, at the fixed point phi of x. A cobweb iteration from y0 converges to that fixed point.</desc>
-  <rect width="340" height="300" fill="#FFFFFF"/>
-
-  <rect x="58" y="53" width="205" height="205" fill="none" stroke="#BEB8B7" stroke-width="0.85" stroke-dasharray="4 3"/>
-  <line x1="46" y1="258" x2="279" y2="258" stroke="#636060" stroke-width="1"/><path d="M 279 258 L 273.6 256.38 L 273.6 259.62 Z" fill="#636060" stroke="none"/>
-  <line x1="58" y1="270" x2="58" y2="37" stroke="#636060" stroke-width="1"/><path d="M 58 37 L 56.38 42.4 L 59.62 42.4 Z" fill="#636060" stroke="none"/>
-  <text x="283" y="261" font-size="11" fill="#636060">y</text>
-  <text x="48" y="35" font-size="11" fill="#636060" text-anchor="end">z</text>
-  <line x1="53.9" y1="262.1" x2="267.1" y2="48.9" stroke="#979797" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="238.4" y="81.7" font-size="10" fill="#979797" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">z = y</text>
-  <path d="M 58 171.9 L 60.05 171.12 L 62.1 170.34 L 64.15 169.56 L 66.2 168.78 L 68.25 168 L 70.3 167.23 L 72.35 166.45 L 74.4 165.67 L 76.45 164.89 L 78.5 164.11 L 80.55 163.33 L 82.6 162.55 L 84.65 161.77 L 86.7 160.99 L 88.75 160.22 L 90.8 159.44 L 92.85 158.66 L 94.9 157.88 L 96.95 157.1 L 99 156.32 L 101.05 155.54 L 103.1 154.76 L 105.15 153.98 L 107.2 153.2 L 109.25 152.43 L 111.3 151.65 L 113.35 150.87 L 115.4 150.09 L 117.45 149.31 L 119.5 148.53 L 121.55 147.75 L 123.6 146.97 L 125.65 146.19 L 127.7 145.41 L 129.75 144.64 L 131.8 143.86 L 133.85 143.08 L 135.9 142.3 L 137.95 141.52 L 140 140.74 L 142.05 139.96 L 144.1 139.18 L 146.15 138.4 L 148.2 137.62 L 150.25 136.85 L 152.3 136.07 L 154.35 135.29 L 156.4 134.51 L 158.45 133.73 L 160.5 132.95 L 162.55 132.17 L 164.6 131.39 L 166.65 130.61 L 168.7 129.83 L 170.75 129.06 L 172.8 128.28 L 174.85 127.5 L 176.9 126.72 L 178.95 125.94 L 181 125.16 L 183.05 124.38 L 185.1 123.6 L 187.15 122.82 L 189.2 122.04 L 191.25 121.26 L 193.3 120.49 L 195.35 119.71 L 197.4 118.93 L 199.45 118.15 L 201.5 117.37 L 203.55 116.59 L 205.6 115.81 L 207.65 115.03 L 209.7 114.25 L 211.75 113.47 L 213.8 112.7 L 215.85 111.92 L 217.9 111.14 L 219.95 110.36 L 222 109.58 L 224.05 108.8 L 226.1 108.02 L 228.15 107.24 L 230.2 106.46 L 232.25 105.69 L 234.3 104.91 L 236.35 104.13 L 238.4 103.35 L 240.45 102.57 L 242.5 101.79 L 244.55 101.01 L 246.6 100.23 L 248.65 99.45 L 250.7 98.67 L 252.75 97.9 L 254.8 97.12 L 256.85 96.34 L 258.9 95.56 L 260.95 94.78 L 263 94" fill="none" stroke="#312F2F" stroke-width="2"/>
-  <text x="78.5" y="120.65" font-size="10" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">z = G<tspan dy="3" font-size="7.5">x</tspan>(y)</text>
-  <circle cx="196.87" cy="119.13" r="3.2" fill="#312F2F"/>
-  <text x="204.87" y="123.13" font-size="10" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">φ(x)</text>
-  <circle cx="74.4" cy="258" r="2.4" fill="#312F2F"/>
-  <text x="74.4" y="253.9" font-size="9.5" fill="#636060" text-anchor="middle">y₀</text>
-  <line x1="74.4" y1="241.6" x2="74.4" y2="165.67" stroke="#636060" stroke-width="0.85"/>
-  <line x1="74.4" y1="165.67" x2="150.33" y2="165.67" stroke="#636060" stroke-width="0.85"/>
-  <line x1="150.33" y1="165.67" x2="150.33" y2="136.81" stroke="#636060" stroke-width="0.85"/>
-  <line x1="150.33" y1="136.81" x2="179.19" y2="136.81" stroke="#636060" stroke-width="0.85"/>
-  <line x1="179.19" y1="136.81" x2="179.19" y2="125.85" stroke="#636060" stroke-width="0.85"/>
-  <line x1="179.19" y1="125.85" x2="190.15" y2="125.85" stroke="#636060" stroke-width="0.85"/>
-  <line x1="190.15" y1="125.85" x2="190.15" y2="121.68" stroke="#636060" stroke-width="0.85"/>
-  <line x1="190.15" y1="121.68" x2="194.32" y2="121.68" stroke="#636060" stroke-width="0.85"/>
-  <line x1="194.32" y1="121.68" x2="194.32" y2="120.1" stroke="#636060" stroke-width="0.85"/>
-  <line x1="58" y1="255" x2="58" y2="261" stroke="#312F2F" stroke-width="1"/>
-  <text x="52" y="273" font-size="9.5" fill="#636060" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">b − δ</text>
-  <line x1="55" y1="258" x2="61" y2="258" stroke="#312F2F" stroke-width="1"/>
-  <line x1="263" y1="255" x2="263" y2="261" stroke="#312F2F" stroke-width="1"/>
-  <text x="263" y="273" font-size="9.5" fill="#636060" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">b + δ</text>
-  <line x1="55" y1="53" x2="61" y2="53" stroke="#312F2F" stroke-width="1"/>
-  <text x="51" y="56" font-size="9.5" fill="#636060" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">b + δ</text>
-  <text x="170" y="286" font-size="9.5" fill="#979797" text-anchor="middle">schematic, not to scale</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="250" viewBox="0 0 280 250" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">A contraction map of an interval with its cobweb</title>
+<desc id="fig-desc">The graph of a contraction on the interval from b minus delta to b plus delta crosses the diagonal once, at the fixed point. A cobweb iteration from y₀ converges to that fixed point.</desc>
+<line x1="61.25" y1="188.75" x2="212.19" y2="188.75" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="218.75,188.75 210.75,192.11 210.75,185.39 218.75,188.75" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="222.75" y="198.75" font-size="11" fill="#BEB8B7" text-anchor="middle">x</text>
+<line x1="61.25" y1="188.75" x2="61.25" y2="37.81" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="61.25,31.25 64.61,39.25 57.89,39.25 61.25,31.25" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="52.25" y="35.25" font-size="11" fill="#BEB8B7" text-anchor="middle">y</text>
+<line x1="61.25" y1="188.75" x2="218.75" y2="31.25" stroke="#979797" stroke-width="0.9" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M 61.25 155.15 C 61.68 154.84 62.97 153.91 63.83 153.29 C 64.69 152.67 65.55 152.05 66.41 151.44 C 67.27 150.82 68.13 150.2 68.99 149.59 C 69.85 148.97 70.71 148.35 71.57 147.74 C 72.43 147.13 73.29 146.52 74.15 145.9 C 75.01 145.29 75.87 144.69 76.73 144.08 C 77.59 143.47 78.45 142.87 79.31 142.27 C 80.17 141.66 81.03 141.06 81.89 140.47 C 82.75 139.87 83.61 139.28 84.47 138.69 C 85.33 138.1 86.19 137.51 87.06 136.92 C 87.92 136.34 88.78 135.76 89.64 135.18 C 90.5 134.6 91.36 134.03 92.22 133.46 C 93.08 132.89 93.94 132.32 94.8 131.76 C 95.66 131.2 96.52 130.64 97.38 130.09 C 98.24 129.54 99.1 128.99 99.96 128.45 C 100.82 127.9 101.68 127.36 102.54 126.83 C 103.4 126.3 104.26 125.77 105.12 125.24 C 105.98 124.72 106.84 124.2 107.7 123.69 C 108.56 123.17 109.42 122.66 110.28 122.16 C 111.14 121.66 112 121.16 112.86 120.67 C 113.72 120.18 114.58 119.69 115.44 119.21 C 116.3 118.73 117.16 118.26 118.02 117.79 C 118.88 117.32 119.74 116.86 120.6 116.4 C 121.46 115.94 122.32 115.49 123.18 115.05 C 124.04 114.6 124.9 114.17 125.76 113.73 C 126.62 113.3 127.48 112.87 128.34 112.45 C 129.2 112.03 130.06 111.62 130.92 111.21 C 131.78 110.8 132.64 110.4 133.5 110 C 134.36 109.61 135.22 109.22 136.08 108.83 C 136.94 108.45 137.81 108.07 138.67 107.7 C 139.53 107.33 140.39 106.96 141.25 106.6 C 142.11 106.24 142.97 105.88 143.83 105.54 C 144.69 105.19 145.55 104.84 146.41 104.51 C 147.27 104.17 148.13 103.84 148.99 103.51 C 149.85 103.19 150.71 102.87 151.57 102.55 C 152.43 102.24 153.29 101.93 154.15 101.62 C 155.01 101.32 155.87 101.02 156.73 100.72 C 157.59 100.43 158.45 100.14 159.31 99.86 C 160.17 99.57 161.03 99.29 161.89 99.02 C 162.75 98.74 163.61 98.47 164.47 98.2 C 165.33 97.94 166.19 97.67 167.05 97.42 C 167.91 97.16 168.77 96.9 169.63 96.65 C 170.49 96.4 171.35 96.16 172.21 95.91 C 173.07 95.67 173.93 95.43 174.79 95.19 C 175.65 94.96 176.51 94.72 177.37 94.49 C 178.23 94.26 179.09 94.04 179.95 93.81 C 180.81 93.59 181.67 93.36 182.53 93.14 C 183.39 92.92 184.25 92.7 185.11 92.49 C 185.97 92.27 186.83 92.06 187.69 91.84 C 188.56 91.63 189.42 91.42 190.28 91.21 C 191.14 91 192 90.79 192.86 90.58 C 193.72 90.37 194.58 90.17 195.44 89.96 C 196.3 89.75 197.16 89.55 198.02 89.34 C 198.88 89.13 199.74 88.93 200.6 88.72 C 201.46 88.51 202.32 88.31 203.18 88.1 C 204.04 87.89 204.9 87.68 205.76 87.47 C 206.62 87.26 207.48 87.05 208.34 86.84 C 209.2 86.63 210.06 86.42 210.92 86.2 C 211.78 85.99 213.07 85.66 213.5 85.56" fill="none" stroke="#312F2F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126.35" cy="123.65" r="2.8" fill="#312F2F"/>
+<text x="134.35" y="119.65" font-size="9" fill="#636060">fixed point</text>
+<polyline points="195.65,54.35 195.65,89.91 160.09,89.91 160.09,89.91 160.09,99.6 150.4,99.6 150.4,99.6 150.4,102.98 147.02,102.98 147.02,102.98 147.02,104.27 145.73,104.27 145.73,104.27 145.73,104.77 145.23,104.77" fill="none" stroke="#636060" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197.75" y="182.45" font-size="9" fill="#636060">y₀</text>
+<circle cx="195.65" cy="188.75" r="2" fill="#636060"/>
+<text x="176.75" y="52.25" font-size="9" fill="#312F2F">y = G(x)</text>
+<text x="183.05" y="71.15" font-size="9" fill="#979797">y = x</text>
 </svg>

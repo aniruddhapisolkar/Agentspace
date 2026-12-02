@@ -1,26 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="336" height="268" viewBox="0 0 336 268" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">The cylindrical volume element</title>
-  <desc id="fig-desc">A small curvilinear box bounded by two rays, two circular arcs and two heights. Its sides are the radial length dr, the arc length r d theta at radius r, and the height dz, so its volume is r dr d theta dz.</desc>
-  <rect width="336" height="268" fill="#FFFFFF"/>
-  <path d="M 252.58 172.74 L 232.98 147.49 L 232.98 81.49 L 252.58 106.74 Z" fill="#E9E3E2" fill-opacity="0.55" stroke="none"/>
-  <path d="M 179.43 111.52 L 180.12 110.79 L 180.71 110.07 L 181.2 109.36 L 181.58 108.66 L 181.87 107.97 L 182.06 107.28 L 182.15 106.61 L 182.13 105.95 L 182.02 105.3 L 181.81 104.67 L 181.49 104.04 L 181.07 103.44 L 180.56 102.85 L 179.94 102.27 L 179.23 101.71 L 178.42 101.17 L 177.51 100.64 L 176.51 100.13 L 175.41 99.64 L 174.22 99.17 L 172.94 98.72 L 171.56 98.29 L 170.1 97.88 L 168.55 97.49 L 232.98 81.49 L 235.78 82.19 L 238.41 82.93 L 240.89 83.7 L 243.2 84.51 L 245.34 85.36 L 247.32 86.24 L 249.13 87.15 L 250.76 88.1 L 252.22 89.08 L 253.5 90.08 L 254.61 91.12 L 255.53 92.19 L 256.28 93.28 L 256.85 94.4 L 257.24 95.54 L 257.44 96.71 L 257.47 97.9 L 257.31 99.11 L 256.97 100.34 L 256.45 101.59 L 255.75 102.85 L 254.87 104.13 L 253.81 105.43 L 252.58 106.74 Z" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.25"/>
-  <line x1="179.43" y1="177.52" x2="179.43" y2="111.52" stroke="#312F2F" stroke-width="1"/>
-  <line x1="252.58" y1="172.74" x2="252.58" y2="106.74" stroke="#312F2F" stroke-width="1"/>
-  <line x1="168.55" y1="163.49" x2="168.55" y2="97.49" stroke="#312F2F" stroke-width="1"/>
-  <line x1="232.98" y1="147.49" x2="232.98" y2="81.49" stroke="#312F2F" stroke-width="1"/>
-  <path d="M 179.43 177.52 L 180.12 176.79 L 180.71 176.07 L 181.2 175.36 L 181.58 174.66 L 181.87 173.97 L 182.06 173.28 L 182.15 172.61 L 182.13 171.95 L 182.02 171.3 L 181.81 170.67 L 181.49 170.04 L 181.07 169.44 L 180.56 168.85 L 179.94 168.27 L 179.23 167.71 L 178.42 167.17 L 177.51 166.64 L 176.51 166.13 L 175.41 165.64 L 174.22 165.17 L 172.94 164.72 L 171.56 164.29 L 170.1 163.88 L 168.55 163.49" fill="none" stroke="#979797" stroke-width="1"/>
-  <path d="M 252.58 172.74 L 253.81 171.43 L 254.87 170.13 L 255.75 168.85 L 256.45 167.59 L 256.97 166.34 L 257.31 165.11 L 257.47 163.9 L 257.44 162.71 L 257.24 161.54 L 256.85 160.4 L 256.28 159.28 L 255.53 158.19 L 254.61 157.12 L 253.5 156.08 L 252.22 155.08 L 250.76 154.1 L 249.13 153.15 L 247.32 152.24 L 245.34 151.36 L 243.2 150.51 L 240.89 149.7 L 238.41 148.93 L 235.78 148.19 L 232.98 147.49" fill="none" stroke="#979797" stroke-width="1"/>
-  <line x1="179.43" y1="177.52" x2="252.58" y2="172.74" stroke="#979797" stroke-width="0.85"/>
-  <line x1="168.55" y1="163.49" x2="232.98" y2="147.49" stroke="#979797" stroke-width="0.85"/>
-  <line x1="179.43" y1="186.52" x2="252.58" y2="181.74" stroke="#636060" stroke-width="0.85"/>
-  <line x1="176.43" y1="183.52" x2="182.43" y2="189.52" stroke="#636060" stroke-width="0.85"/>
-  <line x1="249.58" y1="178.74" x2="255.58" y2="184.74" stroke="#636060" stroke-width="0.85"/>
-  <text x="216.01" y="199.52" font-size="10" fill="#312F2F" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">dr</text>
-  <line x1="258.53" y1="89.19" x2="266.53" y2="83.19" stroke="#636060" stroke-width="0.65"/>
-  <text x="270.53" y="81.19" font-size="10" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">r dθ</text>
-  <line x1="169.43" y1="111.52" x2="169.43" y2="177.52" stroke="#636060" stroke-width="0.85"/>
-  <line x1="166.43" y1="111.52" x2="172.43" y2="111.52" stroke="#636060" stroke-width="0.85"/>
-  <line x1="166.43" y1="177.52" x2="172.43" y2="177.52" stroke="#636060" stroke-width="0.85"/>
-  <text x="164.43" y="147.52" font-size="10" fill="#312F2F" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">dz</text>
-  <text x="230" y="248" font-size="11" fill="#312F2F" text-anchor="middle">dV = r dr dθ dz</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="268" viewBox="0 0 316 268" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">The cylindrical volume element</title>
+<desc id="fig-desc">A small curvilinear box bounded by two rays, two circular arcs and two heights, whose sides are dr, r d theta and dz, so its volume is r dr d theta dz.</desc>
+<polyline points="180.88,174 188.05,169.06 193.39,163.49 196.7,157.48 197.89,151.22 196.92,144.92" fill="none" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.03,185.37 214.61,178.09 222.46,169.88 227.35,161.02 229.1,151.8 227.66,142.51" fill="none" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="180.88" y1="174" x2="204.03" y2="185.37" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="196.92" y1="144.92" x2="227.66" y2="142.51" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<polyline points="180.88,129 188.05,124.06 193.39,118.49 196.7,112.48 197.89,106.22 196.92,99.92" fill="none" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.03,140.37 214.61,133.09 222.46,124.88 227.35,116.02 229.1,106.8 227.66,97.51" fill="none" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="180.88" y1="129" x2="204.03" y2="140.37" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="196.92" y1="99.92" x2="227.66" y2="97.51" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="180.88" y1="174" x2="180.88" y2="129" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="196.92" y1="144.92" x2="196.92" y2="99.92" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="204.03" y1="185.37" x2="204.03" y2="140.37" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="227.66" y1="142.51" x2="227.66" y2="97.51" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="227.66,97.51 227.66,142.51 196.92,144.92 196.92,99.92 227.66,97.51" fill="#E9E3E2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="244" y="192" font-size="10" fill="#636060">r dθ</text>
+<text x="172" y="158" font-size="10" fill="#636060" text-anchor="end">dr</text>
+<text x="246" y="92" font-size="10" fill="#636060">dz</text>
+<line x1="132" y1="162" x2="230.75" y2="193.6" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="237,195.6 228.36,196.36 230.4,189.96 237,195.6" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="242.71" y="201.43" font-size="11" fill="#BEB8B7">x</text>
+<line x1="132" y1="162" x2="188.02" y2="111.78" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="192.9,107.4 189.19,115.24 184.7,110.24 192.9,107.4" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="197.37" y="107.39" font-size="11" fill="#BEB8B7">y</text>
+<line x1="132" y1="162" x2="132" y2="63.56" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="132,57 135.36,65 128.64,65 132,57" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="132" y="55" font-size="11" fill="#BEB8B7" text-anchor="middle">z</text>
 </svg>

@@ -1,39 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">A parameter rectangle mapped to a surface patch</title>
-  <desc id="fig-desc">A small rectangle in the uv-plane mapped to a curved patch, where the tangent vectors span a shaded parallelogram and the cross product is normal to the surface.</desc>
-  <rect width="360" height="300" fill="#FFFFFF"/>
-  <line x1="44" y1="238" x2="128" y2="238" stroke="#636060" stroke-width="0.85"/><path d="M 128 238 L 123.05 236.51 L 123.05 239.49 Z" fill="#636060" stroke="none"/>
-  <line x1="44" y1="238" x2="44" y2="106" stroke="#636060" stroke-width="0.85"/><path d="M 44 106 L 42.52 110.95 L 45.48 110.95 Z" fill="#636060" stroke="none"/>
-  <text x="130" y="250" font-size="11" fill="#636060">u</text>
-  <text x="32" y="108" font-size="11" fill="#636060">v</text>
-  <path d="M 64.4 210 L 91.6 210 L 91.6 182 L 64.4 182 Z" fill="#E9E3E2" stroke="#312F2F" stroke-width="1"/>
-  <circle cx="64.4" cy="210.0" r="2.8" fill="#312F2F"/>
-  <circle cx="91.6" cy="182.0" r="2.4" fill="#FFFFFF" stroke="#312F2F" stroke-width="1"/>
-  <line x1="64.4" y1="222" x2="91.6" y2="222" stroke="#636060" stroke-width="0.85"/>
-  <line x1="64.4" y1="219" x2="64.4" y2="225" stroke="#636060" stroke-width="0.85"/>
-  <line x1="91.6" y1="219" x2="91.6" y2="225" stroke="#636060" stroke-width="0.85"/>
-  <text x="78" y="235" font-size="9.5" fill="#636060" text-anchor="middle">Δu</text>
-  <line x1="51.4" y1="182" x2="51.4" y2="210" stroke="#636060" stroke-width="0.85"/>
-  <line x1="48.4" y1="182" x2="54.4" y2="182" stroke="#636060" stroke-width="0.85"/>
-  <line x1="48.4" y1="210" x2="54.4" y2="210" stroke="#636060" stroke-width="0.85"/>
-  <text x="46.4" y="199" font-size="9.5" fill="#636060" text-anchor="end">Δv</text>
-  <path d="M 161.77 280.96 L 276.57 246.53 L 328.23 189.12 L 213.43 223.56 Z" fill="#FFFFFF" stroke="#312F2F" stroke-width="1.5"/>
-  <path d="M 190.47 264.82 L 194.16 260.72 L 197.85 256.62 L 201.54 252.52 L 205.23 248.42 L 208.92 244.32 L 212.61 240.22 L 216.3 236.12 L 219.99 232.02 L 223.68 227.92 L 227.37 223.82 L 231.06 219.72 L 234.75 215.62 L 238.44 211.52 L 242.13 207.42" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <path d="M 174.69 266.62 L 182.88 261.49 L 191.09 256.77 L 199.28 252.47 L 207.49 248.57 L 215.69 245.09 L 223.88 242.01 L 232.09 239.35 L 240.28 237.09 L 248.49 235.25 L 256.69 233.81 L 264.88 232.79 L 273.08 232.18 L 281.29 231.97 L 289.49 232.18" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <path d="M 219.17 253.7 L 222.86 249.6 L 226.55 245.5 L 230.24 241.4 L 233.93 237.3 L 237.62 233.2 L 241.31 229.1 L 245 225 L 248.69 220.9 L 252.38 216.8 L 256.07 212.7 L 259.76 208.6 L 263.45 204.5 L 267.14 200.4 L 270.83 196.3" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <path d="M 187.6 252.26 L 195.8 247.14 L 204 242.43 L 212.2 238.12 L 220.4 234.22 L 228.6 230.74 L 236.8 227.66 L 245 225 L 253.2 222.75 L 261.4 220.9 L 269.6 219.47 L 277.8 218.44 L 286 217.82 L 294.2 217.62 L 302.4 217.82" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <path d="M 247.87 247.6 L 251.56 243.5 L 255.25 239.4 L 258.94 235.3 L 262.63 231.2 L 266.32 227.1 L 270.01 223 L 273.7 218.9 L 277.39 214.8 L 281.08 210.7 L 284.77 206.6 L 288.46 202.5 L 292.15 198.4 L 295.84 194.3 L 299.53 190.2" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <path d="M 200.51 237.91 L 208.72 232.79 L 216.91 228.07 L 225.12 223.77 L 233.31 219.88 L 241.52 216.39 L 249.72 213.31 L 257.92 210.65 L 266.12 208.4 L 274.31 206.55 L 282.51 205.12 L 290.71 204.09 L 298.91 203.47 L 307.12 203.27 L 315.31 203.47" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <path d="M 245 225 L 286 212.7 L 304.45 192.2 L 263.45 204.5 Z" fill="#E9E3E2" stroke="#312F2F" stroke-width="0.85"/>
-  <line x1="245" y1="225" x2="286" y2="212.7" stroke="#312F2F" stroke-width="1.25"/><path d="M 286 212.7 L 279.58 212.7 L 280.64 216.24 Z" fill="#312F2F" stroke="none"/>
-  <line x1="245" y1="225" x2="263.45" y2="204.5" stroke="#312F2F" stroke-width="1.25"/><path d="M 263.45 204.5 L 257.96 207.84 L 260.71 210.3 Z" fill="#312F2F" stroke="none"/>
-  <line x1="245" y1="225" x2="215" y2="147.65" stroke="#312F2F" stroke-width="1.25"/><path d="M 215 147.65 L 215.51 154.05 L 218.95 152.72 Z" fill="#312F2F" stroke="none"/>
-  <circle cx="245" cy="225" r="3.2" fill="#312F2F"/>
-  <text x="300" y="234.7" font-size="9.5" fill="#312F2F" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">rᵤ Δu</text>
-  <text x="256.45" y="196.5" font-size="9.5" fill="#312F2F" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">rᵥ Δv</text>
-  <text x="210" y="142.65" font-size="9.5" fill="#312F2F" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">rᵤ × rᵥ</text>
-  <text x="236" y="239" font-size="9.5" fill="#312F2F" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">P</text>
-  <path d="M 114 168 L 128 164 L 150 184" fill="none" stroke="#636060" stroke-width="1.25"/><path d="M 150 184 L 146.69 178.5 L 144.21 181.23 Z" fill="#636060" stroke="none"/>
-  <text x="126" y="156" font-size="11" fill="#636060" text-anchor="middle">r</text>
-  <text x="186" y="292" font-size="8.5" fill="#636060" text-anchor="middle">the marked corners are (u₀, v₀) and (u₀+Δu, v₀+Δv)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="214" viewBox="0 0 316 214" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">A parameter rectangle mapped to a surface patch</title>
+<desc id="fig-desc">A small rectangle in the uv-plane mapped to a curved patch, where the tangent vectors span a shaded parallelogram and the cross product is normal to the surface.</desc>
+<line x1="34.62" y1="139.41" x2="105.9" y2="139.41" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="112.46,139.41 104.46,142.77 104.46,136.05 112.46,139.41" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="116.46" y="149.41" font-size="10" fill="#BEB8B7" text-anchor="middle">u</text>
+<line x1="34.62" y1="139.41" x2="34.62" y2="40.09" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="34.62,33.53 37.98,41.53 31.26,41.53 34.62,33.53" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="25.62" y="37.53" font-size="10" fill="#BEB8B7" text-anchor="middle">v</text>
+<polygon points="54.43,109.76 89.82,109.76 89.82,61.76 54.43,61.76 54.43,109.76" fill="#E9E3E2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="54.43,109.76 89.82,109.76 89.82,61.76 54.43,61.76 54.43,109.76" fill="none" stroke="#312F2F" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="64.34" y="49.06" font-size="11" fill="#636060">D</text>
+<polyline points="158.48,148.11 160.23,144.19 161.98,140.46 163.74,136.93 165.49,133.59 167.25,130.45 169,127.5 170.75,124.76 172.51,122.2 174.26,119.85 176.02,117.69 177.77,115.72 179.52,113.95 181.28,112.38 183.03,111.01 184.78,109.83 186.54,108.84 188.29,108.05 190.05,107.46 191.8,107.06 193.55,106.86 195.31,106.86 197.06,107.05 198.82,107.43 200.57,108.02 202.32,108.8" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="177.38,144.38 179.13,140.45 180.88,136.72 182.64,133.19 184.39,129.86 186.15,126.72 187.9,123.77 189.65,121.02 191.41,118.47 193.16,116.12 194.92,113.95 196.67,111.99 198.42,110.22 200.18,108.65 201.93,107.27 203.68,106.09 205.44,105.11 207.19,104.32 208.95,103.73 210.7,103.33 212.45,103.13 214.21,103.12 215.96,103.32 217.72,103.7 219.47,104.29 221.22,105.06" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.28,148.3 198.03,144.37 199.78,140.65 201.54,137.11 203.29,133.78 205.05,130.64 206.8,127.69 208.55,124.95 210.31,122.39 212.06,120.04 213.82,117.88 215.57,115.91 217.32,114.14 219.08,112.57 220.83,111.19 222.58,110.01 224.34,109.03 226.09,108.24 227.85,107.65 229.6,107.25 231.35,107.05 233.11,107.05 234.86,107.24 236.62,107.62 238.37,108.21 240.12,108.99" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="215.18,159.87 216.93,155.95 218.68,152.22 220.44,148.69 222.19,145.35 223.95,142.21 225.7,139.27 227.45,136.52 229.21,133.97 230.96,131.61 232.72,129.45 234.47,127.49 236.22,125.72 237.98,124.15 239.73,122.77 241.48,121.59 243.24,120.61 244.99,119.82 246.75,119.22 248.5,118.83 250.25,118.63 252.01,118.62 253.76,118.81 255.52,119.2 257.27,119.78 259.02,120.56" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="234.08,179.1 235.83,175.18 237.58,171.45 239.34,167.92 241.09,164.58 242.85,161.44 244.6,158.5 246.35,155.75 248.11,153.2 249.86,150.84 251.62,148.68 253.37,146.72 255.12,144.95 256.88,143.38 258.63,142 260.38,140.82 262.14,139.84 263.89,139.05 265.65,138.46 267.4,138.06 269.15,137.86 270.91,137.85 272.66,138.04 274.42,138.43 276.17,139.01 277.92,139.79" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="158.48,148.11 161.5,147 164.52,146.08 167.55,145.36 170.57,144.84 173.6,144.51 176.62,144.38 179.64,144.44 182.67,144.7 185.69,145.16 188.72,145.81 191.74,146.66 194.76,147.7 197.79,148.94 200.81,150.38 203.84,152.01 206.86,153.84 209.88,155.86 212.91,158.08 215.93,160.5 218.96,163.11 221.98,165.92 225,168.92 228.03,172.12 231.05,175.51 234.08,179.11" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="169.44,126.8 172.46,125.69 175.49,124.77 178.51,124.05 181.53,123.53 184.56,123.2 187.58,123.07 190.61,123.13 193.63,123.39 196.65,123.85 199.68,124.5 202.7,125.35 205.73,126.39 208.75,127.63 211.77,129.07 214.8,130.7 217.82,132.53 220.85,134.55 223.87,136.77 226.89,139.19 229.92,141.8 232.94,144.61 235.97,147.61 238.99,150.81 242.01,154.2 245.04,157.8" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="180.4,113.14 183.42,112.03 186.45,111.12 189.47,110.4 192.5,109.87 195.52,109.55 198.54,109.41 201.57,109.48 204.59,109.74 207.62,110.19 210.64,110.85 213.66,111.69 216.69,112.74 219.71,113.98 222.74,115.41 225.76,117.04 228.78,118.87 231.81,120.9 234.83,123.12 237.86,125.53 240.88,128.14 243.9,130.95 246.93,133.95 249.95,137.15 252.98,140.55 256,144.14" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="191.36,107.14 194.39,106.03 197.41,105.12 200.43,104.4 203.46,103.87 206.48,103.54 209.51,103.41 212.53,103.48 215.55,103.74 218.58,104.19 221.6,104.85 224.63,105.69 227.65,106.74 230.67,107.98 233.7,109.41 236.72,111.04 239.75,112.87 242.77,114.9 245.79,117.12 248.82,119.53 251.84,122.14 254.87,124.95 257.89,127.95 260.91,131.15 263.94,134.55 266.96,138.14" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="202.32,108.8 205.35,107.69 208.37,106.77 211.4,106.05 214.42,105.53 217.44,105.2 220.47,105.07 223.49,105.13 226.52,105.39 229.54,105.85 232.56,106.5 235.59,107.35 238.61,108.39 241.64,109.63 244.66,111.07 247.68,112.7 250.71,114.53 253.73,116.55 256.76,118.77 259.78,121.18 262.8,123.8 265.83,126.6 268.85,129.61 271.88,132.81 274.9,136.2 277.92,139.79" fill="none" stroke="#979797" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="211.61,110 236.81,123.06 251.43,117.66 226.23,104.61 211.61,110" fill="#E9E3E2" stroke="#312F2F" stroke-width="1" stroke-linejoin="round"/>
+<line x1="211.61" y1="110" x2="231.72" y2="120.42" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="236.81,123.06 229.25,122.45 231.95,117.23 236.81,123.06" fill="#312F2F" stroke="none" stroke-linejoin="round"/>
+<line x1="211.61" y1="110" x2="220.85" y2="106.6" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="226.23,104.61 220.68,109.79 218.65,104.27 226.23,104.61" fill="#312F2F" stroke="none" stroke-linejoin="round"/>
+<line x1="211.61" y1="110" x2="233.33" y2="46.64" stroke="#636060" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="235.32,40.82 235.87,48.94 229.91,46.89 235.32,40.82" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<text x="240.1" y="35.63" font-size="9" fill="#636060">σᵤ × σᵥ</text>
+<text x="242.81" y="136.06" font-size="9" fill="#312F2F">σᵤ</text>
+<text x="208.23" y="100.61" font-size="9" fill="#312F2F">σᵥ</text>
+<text x="152.26" y="159.53" font-size="10" fill="#636060" text-anchor="end">σ(u, v)</text>
+<line x1="24" y1="196" x2="38.53" y2="200.65" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="44,202.4 36.44,203.07 38.23,197.47 44,202.4" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="48.76" y="207.92" font-size="11" fill="#BEB8B7">x</text>
+<line x1="24" y1="196" x2="31.33" y2="189.43" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="35.6,185.6 32.35,192.46 28.43,188.08 35.6,185.6" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="39.32" y="186.26" font-size="11" fill="#BEB8B7">y</text>
+<line x1="24" y1="196" x2="24" y2="181.74" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="24,176 26.94,183 21.06,183 24,176" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="24" y="175" font-size="11" fill="#BEB8B7" text-anchor="middle">z</text>
 </svg>

@@ -1,15 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="250" viewBox="0 0 340 250" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">Two constraints and the span of their normals</title>
-  <desc id="fig-desc">The planes x + y + z = 1 and x = y intersect in the feasible line x = y, z = 1 - 2x. At the minimiser (1/3,1/3,1/3) the gradient of f = x squared plus y squared plus z squared lies along the normal of the first plane, since its coefficient on the second normal is zero.</desc>
-  <rect width="340" height="250" fill="#FFFFFF"/>
-  <line x1="96" y1="140" x2="188.14" y2="185.05" stroke="#636060" stroke-width="1.1"/><path d="M 191.4 186.64 L 183.79 187.18 L 187.15 180.3 Z" fill="#636060"/>
-  <text x="197.4" y="192.64" font-size="11" fill="#636060">n&#8322;</text>
-  <line x1="96" y1="140" x2="252.93" y2="49.81" stroke="#979797" stroke-width="1.1"/><path d="M 256.08 48 L 252.27 54.61 L 248.45 47.97 Z" fill="#979797"/>
-  <text x="263.08" y="50" font-size="11" fill="#636060">n&#8321;</text>
-  <line x1="96" y1="140" x2="197.85" y2="81.47" stroke="#312F2F" stroke-width="2.4"/><path d="M 202.14 79 L 196.94 88.01 L 191.74 78.96 Z" fill="#312F2F"/>
-  <circle cx="96" cy="140" r="2.6" fill="#312F2F"/>
-  <text x="214.14" y="92" font-size="11" fill="#312F2F">&#8711;f</text>
-  <text x="16" y="26" font-size="10" fill="#636060">at (&#8531;, &#8531;, &#8531;)</text>
-  <text x="16" y="224" font-size="11" fill="#312F2F">&#8711;f = &#8532;n&#8321; + 0 &#183; n&#8322;</text>
-  <text x="16" y="240" font-size="9.5" fill="#979797">the two normals span the plane normal to the feasible line</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="268" viewBox="0 0 296 268" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">Two constraints and the span of their normals</title>
+<desc id="fig-desc">The planes x + y + z = 1 and x = y intersect in the feasible line x = y, z = 1 - 2x. At the minimiser the gradient of f lies along the normal of the first plane.</desc>
+<polygon points="214,195.68 182.92,133.52 140,98 214,195.68" fill="#E9E3E2" stroke="#312F2F" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="140,172 221.84,161.64 221.84,87.64 140,98 140,172" fill="#E9E3E2" stroke="#312F2F" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="122.46,78.02 124.71,80.58 126.96,83.14 129.21,85.7 131.46,88.27 133.7,90.83 135.95,93.39 138.2,95.95 140.45,98.51 142.7,101.07 144.95,103.64 147.2,106.2 149.44,108.76 151.69,111.32 153.94,113.88 156.19,116.44 158.44,119 160.69,121.57 162.93,124.13 165.18,126.69 167.43,129.25 169.68,131.81 171.93,134.37 174.18,136.94 176.43,139.5 178.67,142.06 180.92,144.62 183.17,147.18 185.42,149.74 187.67,152.3 189.92,154.87 192.16,157.43 194.41,159.99 196.66,162.55 198.91,165.11 201.16,167.67 203.41,170.24 205.66,172.8 207.9,175.36 210.15,177.92" fill="none" stroke="#312F2F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="178.97" cy="142.4" r="2.8" fill="#312F2F"/>
+<text x="185.97" y="137.4" font-size="9" fill="#312F2F">minimiser</text>
+<line x1="178.97" y1="142.4" x2="237.88" y2="97.66" stroke="#636060" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="243.1,93.69 238.76,101.21 234.7,95.86 243.1,93.69" fill="#636060" stroke="none" stroke-linejoin="round"/>
+<text x="251.83" y="90.11" font-size="9" fill="#636060">n₁</text>
+<line x1="178.97" y1="142.4" x2="192.89" y2="170.23" stroke="#979797" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="195.46,175.37 189.7,170.42 194.96,167.79 195.46,175.37" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<text x="199.99" y="178.44" font-size="9" fill="#979797">n₂</text>
+<line x1="178.97" y1="142.4" x2="258.13" y2="82.28" stroke="#312F2F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="263.35,78.31 259.01,85.83 254.95,80.48 263.35,78.31" fill="#312F2F" stroke="none" stroke-linejoin="round"/>
+<text x="271.4" y="75.24" font-size="10" fill="#312F2F">∇f</text>
+<text x="145.85" y="104.66" font-size="9" fill="#636060">x + y + z = 1</text>
+<text x="210.31" y="152.76" font-size="9" fill="#636060">x = y</text>
+<line x1="24" y1="250" x2="40.53" y2="255.29" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="46,257.04 38.44,257.71 40.23,252.11 46,257.04" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="50.76" y="262.56" font-size="11" fill="#BEB8B7">x</text>
+<line x1="24" y1="250" x2="32.49" y2="242.39" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="36.76,238.56 33.51,245.42 29.59,241.04 36.76,238.56" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="40.48" y="239.22" font-size="11" fill="#BEB8B7">y</text>
+<line x1="24" y1="250" x2="24" y2="233.74" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="24,228 26.94,235 21.06,235 24,228" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="24" y="227" font-size="11" fill="#BEB8B7" text-anchor="middle">z</text>
 </svg>

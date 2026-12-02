@@ -1,27 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="288" viewBox="0 0 300 288" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">Reversing the order of integration over a triangle</title>
-  <desc id="fig-desc">The unit square with the line y = x. The triangle above the diagonal is the region D with 0 at most y at most 1 and 0 at most x at most y. A horizontal strip at height y runs from x = 0 to the diagonal, so integrating first in x removes the non-elementary antiderivative of e to the y squared.</desc>
-  <rect width="300" height="288" fill="#FFFFFF"/>
-  <path d="M 54 244 L 240 244 L 240 58 Z" fill="#E9E3E2" stroke="none"/>
-  <rect x="54" y="58" width="186" height="186" fill="none" stroke="#BEB8B7" stroke-width="0.85"/>
-  <line x1="54" y1="244" x2="240" y2="58" stroke="#312F2F" stroke-width="1.5"/>
-  <line x1="30" y1="244" x2="274" y2="244" stroke="#BEB8B7" stroke-width="0.85"/><path d="M 274 244 L 269.05 242.51 L 269.05 245.49 Z" fill="#BEB8B7" stroke="none"/>
-  <line x1="54" y1="270" x2="54" y2="36" stroke="#BEB8B7" stroke-width="0.85"/><path d="M 54 36 L 52.52 40.95 L 55.48 40.95 Z" fill="#BEB8B7" stroke="none"/>
-  <text x="278" y="248" font-size="12" fill="#636060">x</text>
-  <text x="50" y="32" font-size="12" fill="#636060" text-anchor="end">y</text>
-  <text x="48" y="257" font-size="10" fill="#636060" text-anchor="end">0</text>
-  <text x="240" y="259" font-size="10" fill="#636060" text-anchor="middle">1</text>
-  <text x="48" y="62" font-size="10" fill="#636060" text-anchor="end">1</text>
-  <line x1="240" y1="241" x2="240" y2="247" stroke="#636060" stroke-width="0.85"/>
-  <line x1="51" y1="58" x2="57" y2="58" stroke="#636060" stroke-width="0.85"/>
-  <line x1="54" y1="128.68" x2="165.32" y2="128.68" stroke="#312F2F" stroke-width="2.2"/>
-  <path d="M 169.32 128.68 L 160.32 125.98 L 160.32 131.38 Z" fill="#312F2F" stroke="none"/>
-  <circle cx="54" cy="128.68" r="2.8" fill="#FFFFFF" stroke="#312F2F" stroke-width="1.25"/>
-  <text x="57" y="145.68" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">x = 0</text>
-  <text x="165.32" y="145.68" font-size="9.5" fill="#636060" text-anchor="end" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">x = y</text>
-  <line x1="51" y1="128.68" x2="57" y2="128.68" stroke="#636060" stroke-width="0.85"/>
-  <text x="48" y="132.68" font-size="10" fill="#636060" text-anchor="end">y</text>
-  <text x="176.2" y="103.8" font-size="10" fill="#636060" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke" transform="rotate(-45 176.2 103.8)">y = x</text>
-  <text x="202.8" y="180.76" font-size="13" fill="#312F2F" text-anchor="middle">D</text>
-  <text x="150" y="280" font-size="10" fill="#636060" text-anchor="middle">D: 0 ≤ y ≤ 1,   0 ≤ x ≤ y</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="236" viewBox="0 0 276 236" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">Reversing the order of integration over a triangle</title>
+<desc id="fig-desc">The unit square with the line y = x. The triangle above the diagonal is the region D, and a horizontal strip at height y runs from x = 0 to the diagonal.</desc>
+<polygon points="76,175 76,50 201,50 76,175" fill="#E9E3E2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<line x1="76" y1="175" x2="213.5" y2="37.5" stroke="#312F2F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="76" y1="50" x2="213.5" y2="50" stroke="#312F2F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="76" y1="175" x2="76" y2="37.5" stroke="#312F2F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="76" y1="175" x2="211.94" y2="175" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="218.5,175 210.5,178.36 210.5,171.64 218.5,175" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="222.5" y="185" font-size="10" fill="#BEB8B7" text-anchor="middle">x</text>
+<line x1="76" y1="175" x2="76" y2="39.06" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="76,32.5 79.36,40.5 72.64,40.5 76,32.5" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="67" y="36.5" font-size="10" fill="#BEB8B7" text-anchor="middle">y</text>
+<line x1="76" y1="96.25" x2="154.75" y2="96.25" stroke="#979797" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="154.75" y1="96.25" x2="147.58" y2="96.25" stroke="#979797" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="142.25,96.25 148.75,93.52 148.75,98.98 142.25,96.25" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<text x="113.5" y="90.25" font-size="10" fill="#636060" text-anchor="middle">y</text>
+<text x="137" y="126.5" font-size="10" fill="#636060">y = x</text>
+<text x="111" y="67.5" font-size="13" fill="#312F2F">D</text>
+<text x="201" y="189" font-size="10" fill="#636060" text-anchor="middle">1</text>
+<text x="66" y="54" font-size="10" fill="#636060" text-anchor="end">1</text>
 </svg>

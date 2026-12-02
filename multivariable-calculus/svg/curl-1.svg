@@ -1,16 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="310" height="272" viewBox="0 0 310 272" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">Circulation around a small rectangle</title>
-  <desc id="fig-desc">A counterclockwise rectangle with field arrows on its edges, the top horizontal arrow stronger than the bottom and the right vertical arrow stronger than the left, so the net circulation is positive.</desc>
-  <rect width="310" height="272" fill="#FFFFFF"/>
-  <path d="M 108 88 L 212 88 L 212 158 L 108 158 Z" fill="none" stroke="#312F2F" stroke-width="1.5"/>
-  <line x1="120" y1="150" x2="186.7" y2="150" stroke="#636060" stroke-width="1.1"/><path d="M 190 150 L 184 153.48 L 184 146.52 Z" fill="#636060"/>
-  <line x1="200" y1="96" x2="134.18" y2="96" stroke="#312F2F" stroke-width="2"/><path d="M 130 96 L 137.6 91.59 L 137.6 100.41 Z" fill="#312F2F"/>
-  <line x1="114" y1="142" x2="114" y2="107.3" stroke="#636060" stroke-width="1.1"/><path d="M 114 104 L 117.48 110 L 110.52 110 Z" fill="#636060"/>
-  <line x1="206" y1="148" x2="206" y2="112.18" stroke="#312F2F" stroke-width="2"/><path d="M 206 108 L 210.41 115.6 L 201.59 115.6 Z" fill="#312F2F"/>
-  <line x1="108" y1="171" x2="108" y2="179" stroke="#979797" stroke-width="0.8"/><line x1="212" y1="171" x2="212" y2="179" stroke="#979797" stroke-width="0.8"/><line x1="108" y1="175" x2="212" y2="175" stroke="#979797" stroke-width="0.8"/><text x="160" y="187.5" font-size="10" fill="#979797" text-anchor="middle"></text>
-  <text x="160" y="180" font-size="10" fill="#636060" text-anchor="middle">&#916;x</text>
-  <line x1="236" y1="88" x2="228" y2="88" stroke="#979797" stroke-width="0.8"/><line x1="236" y1="158" x2="228" y2="158" stroke="#979797" stroke-width="0.8"/><line x1="232" y1="88" x2="232" y2="158" stroke="#979797" stroke-width="0.8"/><text x="223" y="122.65" font-size="-1" fill="#979797" text-anchor="middle"></text>
-  <text x="242" y="127" font-size="10" fill="#636060">&#916;y</text>
-  <text x="160" y="72" font-size="11" fill="#312F2F" text-anchor="middle">&#8750; F &#183; dr &gt; 0</text>
-  <line x1="40" y1="238" x2="92.42" y2="238" stroke="#BEB8B7" stroke-width="1"/><path d="M 96 238 L 89.5 241.77 L 89.5 234.23 Z" fill="#BEB8B7"/><line x1="40" y1="238" x2="40" y2="175.57" stroke="#BEB8B7" stroke-width="1"/><path d="M 40 172 L 43.77 178.5 L 36.23 178.5 Z" fill="#BEB8B7"/><text x="101" y="242" font-size="11" fill="#636060">x</text><text x="38" y="165" font-size="11" fill="#636060" text-anchor="end">y</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="250" viewBox="0 0 288 250" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">Circulation around a small rectangle</title>
+<desc id="fig-desc">A counterclockwise rectangle with field arrows on its four edges, the top arrow stronger than the bottom and the right arrow stronger than the left, so the net circulation is positive.</desc>
+<polygon points="93.78,154.86 218.22,154.86 218.22,73.14 93.78,73.14 93.78,154.86" fill="none" stroke="#312F2F" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="103.56" y1="144.88" x2="196.11" y2="144.88" stroke="#979797" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="202.67,144.88 194.67,148.24 194.67,141.52 202.67,144.88" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="208.44" y1="144.88" x2="208.44" y2="94.14" stroke="#312F2F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="208.44,86.76 212.22,95.76 204.66,95.76 208.44,86.76" fill="#312F2F" stroke="none" stroke-linejoin="round"/>
+<line x1="208.44" y1="83.12" x2="116.71" y2="83.12" stroke="#312F2F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="109.33,83.12 118.33,79.34 118.33,86.9 109.33,83.12" fill="#312F2F" stroke="none" stroke-linejoin="round"/>
+<line x1="103.56" y1="83.12" x2="103.56" y2="134.68" stroke="#979797" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="103.56,141.24 100.2,133.24 106.92,133.24 103.56,141.24" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="60.44" y1="193.46" x2="240.55" y2="193.46" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="247.11,193.46 239.11,196.82 239.11,190.1 247.11,193.46" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="251.11" y="203.46" font-size="11" fill="#BEB8B7" text-anchor="middle">x</text>
+<line x1="60.44" y1="193.46" x2="60.44" y2="45.64" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="60.44,39.08 63.8,47.08 57.08,47.08 60.44,39.08" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="51.44" y="43.08" font-size="11" fill="#BEB8B7" text-anchor="middle">y</text>
+<line x1="93.78" y1="178.86" x2="218.22" y2="178.86" stroke="#636060" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="89.78" y1="178.86" x2="97.78" y2="178.86" stroke="#636060" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="214.22" y1="178.86" x2="222.22" y2="178.86" stroke="#636060" stroke-width="0.9" stroke-linecap="round"/>
+<text x="156" y="185.86" font-size="10" fill="#636060" text-anchor="middle">Δx</text>
+<line x1="184.22" y1="154.86" x2="184.22" y2="73.14" stroke="#636060" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="184.22" y1="158.86" x2="184.22" y2="150.86" stroke="#636060" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="184.22" y1="77.14" x2="184.22" y2="69.14" stroke="#636060" stroke-width="0.9" stroke-linecap="round"/>
+<text x="177.22" y="114" font-size="10" fill="#636060" text-anchor="end" dominant-baseline="middle">Δy</text>
+<text x="156" y="48.16" font-size="12" fill="#312F2F" text-anchor="middle">∮ F · dr &gt; 0</text>
+<text x="156" y="114" font-size="11" fill="#636060" text-anchor="middle">curl F &gt; 0</text>
 </svg>

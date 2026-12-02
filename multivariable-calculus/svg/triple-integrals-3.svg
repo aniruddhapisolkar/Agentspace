@@ -1,22 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="252" viewBox="0 0 340 252" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">The standard tetrahedron in the first octant</title>
-  <desc id="fig-desc">The tetrahedron with vertices at the origin and the unit points on the three axes, cut out by the plane x + y + z = 1. The outline and internal edges are drawn through the transparent solid, the slanted face is shaded, and a dashed horizontal triangular slice at height z = 0.6 sits inside it.</desc>
-  <rect width="340" height="252" fill="#FFFFFF"/>
-  <path d="M 225.08 194 L 78.92 194 L 152 68 Z" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.5"/>
-  <path d="M 193.76 140 L 110.24 140 L 152 116 Z" fill="#FFFFFF" fill-opacity="0.6" stroke="#312F2F" stroke-width="0.85" stroke-dasharray="4 3"/>
-  <circle cx="152" cy="116" r="2.4" fill="#312F2F"/>
-  <line x1="152" y1="152" x2="225.08" y2="194" stroke="#312F2F" stroke-width="1.25"/>
-  <line x1="152" y1="152" x2="78.92" y2="194" stroke="#312F2F" stroke-width="1.25"/>
-  <line x1="152" y1="152" x2="152" y2="68" stroke="#312F2F" stroke-width="1.25"/>
-  <text x="146" y="158" font-size="10" fill="#636060" text-anchor="end">O</text>
-  <text x="229.08" y="208" font-size="10" fill="#636060">(1, 0, 0)</text>
-  <text x="74.92" y="208" font-size="10" fill="#636060" text-anchor="end">(0, 1, 0)</text>
-  <text x="146" y="67" font-size="10" fill="#636060" text-anchor="end">(0, 0, 1)</text>
-  <text x="196" y="100" font-size="10" fill="#312F2F" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">x + y + z = 1</text>
-  <text x="144" y="106" font-size="11" fill="#636060" text-anchor="end">z</text>
-  <text x="207" y="141" font-size="9.5" fill="#636060" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">z = 0.6</text>
-  <line x1="205" y1="138" x2="196" y2="138" stroke="#636060" stroke-width="0.65"/>
-  <text x="150" y="176" font-size="12" fill="#636060" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">Ω</text>
-  <text x="150" y="191" font-size="9.5" fill="#636060" text-anchor="middle" stroke="#FFFFFF" stroke-width="2.2" paint-order="stroke">x + y ≤ 1</text>
-  <text x="170" y="243" font-size="10" fill="#636060" text-anchor="middle">0 ≤ z ≤ 1 − x − y over Ω</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="280" viewBox="0 0 286 280" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">The standard tetrahedron in the first octant</title>
+<desc id="fig-desc">The tetrahedron with vertices at the origin and the unit points on the three axes, cut out by the plane x + y + z = 1. The slanted face is shaded and a dashed horizontal slice sits inside it.</desc>
+<polygon points="242,244.4 191.6,143.6 122,86 242,244.4" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="122" y1="206" x2="242" y2="244.4" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="122" y1="206" x2="191.6" y2="143.6" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="242" y1="244.4" x2="191.6" y2="143.6" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="242" y1="244.4" x2="122" y2="86" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="191.6" y1="143.6" x2="122" y2="86" stroke="#312F2F" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="122" y1="206" x2="122" y2="86" stroke="#BEB8B7" stroke-width="0.9" stroke-dasharray="4 3" stroke-linecap="round"/>
+<polygon points="188,173.12 160.28,117.68 122,152 188,173.12" fill="none" stroke="#636060" stroke-width="0.9" stroke-dasharray="4 3" stroke-linejoin="round"/>
+<text x="132" y="158" font-size="9" fill="#636060">z = 0.45</text>
+<text x="110" y="220" font-size="11" fill="#312F2F">O</text>
+<text x="250" y="258.4" font-size="10" fill="#636060">1</text>
+<text x="199.6" y="147.6" font-size="10" fill="#636060">1</text>
+<text x="112" y="80" font-size="10" fill="#636060" text-anchor="end">1</text>
+<text x="196.46" y="159.44" font-size="9" fill="#636060">x + y + z = 1</text>
+<line x1="22" y1="258" x2="38.53" y2="263.29" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="44,265.04 36.44,265.71 38.23,260.11 44,265.04" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="48.76" y="270.56" font-size="11" fill="#BEB8B7">x</text>
+<line x1="22" y1="258" x2="30.49" y2="250.39" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="34.76,246.56 31.51,253.42 27.59,249.04 34.76,246.56" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="38.48" y="247.22" font-size="11" fill="#BEB8B7">y</text>
+<line x1="22" y1="258" x2="22" y2="241.74" stroke="#BEB8B7" stroke-width="1" stroke-linecap="round"/>
+<polygon points="22,236 24.94,243 19.06,243 22,236" fill="#BEB8B7" stroke="none" stroke-linejoin="round"/>
+<text x="22" y="235" font-size="11" fill="#BEB8B7" text-anchor="middle">z</text>
 </svg>

@@ -1,32 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="178" viewBox="0 0 360 178" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-  <title id="fig-title">Source, sink and volume-preserving flow</title>
-  <desc id="fig-desc">Three small regions with the same arrows: outward flow where divergence is positive, inward flow where it is negative, and balanced through-flow where divergence is zero.</desc>
-  <rect width="360" height="178" fill="#FFFFFF"/>
-  <circle cx="64" cy="82" r="30" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.25"/>
-  <line x1="72" y1="82" x2="108" y2="82" stroke="#312F2F" stroke-width="1"/><path d="M 108 82 L 102.6 80.38 L 102.6 83.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="68" y1="75.07" x2="86" y2="43.89" stroke="#312F2F" stroke-width="1"/><path d="M 86 43.89 L 81.9 47.76 L 84.71 49.38 Z" fill="#312F2F" stroke="none"/>
-  <line x1="60" y1="75.07" x2="42" y2="43.89" stroke="#312F2F" stroke-width="1"/><path d="M 42 43.89 L 43.29 49.38 L 46.1 47.76 Z" fill="#312F2F" stroke="none"/>
-  <line x1="56" y1="82" x2="20" y2="82" stroke="#312F2F" stroke-width="1"/><path d="M 20 82 L 25.4 83.62 L 25.4 80.38 Z" fill="#312F2F" stroke="none"/>
-  <line x1="60" y1="88.93" x2="42" y2="120.11" stroke="#312F2F" stroke-width="1"/><path d="M 42 120.11 L 46.1 116.24 L 43.29 114.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="68" y1="88.93" x2="86" y2="120.11" stroke="#312F2F" stroke-width="1"/><path d="M 86 120.11 L 84.71 114.62 L 81.9 116.24 Z" fill="#312F2F" stroke="none"/>
-  <text x="64" y="140" font-size="10" fill="#312F2F" text-anchor="middle">div F &gt; 0</text>
-  <text x="64" y="156" font-size="9.5" fill="#636060" text-anchor="middle">source</text>
-  <circle cx="180" cy="82" r="30" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.25"/>
-  <line x1="224" y1="82" x2="188" y2="82" stroke="#312F2F" stroke-width="1"/><path d="M 188 82 L 193.4 83.62 L 193.4 80.38 Z" fill="#312F2F" stroke="none"/>
-  <line x1="202" y1="43.89" x2="184" y2="75.07" stroke="#312F2F" stroke-width="1"/><path d="M 184 75.07 L 188.1 71.2 L 185.3 69.58 Z" fill="#312F2F" stroke="none"/>
-  <line x1="158" y1="43.89" x2="176" y2="75.07" stroke="#312F2F" stroke-width="1"/><path d="M 176 75.07 L 174.7 69.58 L 171.9 71.2 Z" fill="#312F2F" stroke="none"/>
-  <line x1="136" y1="82" x2="172" y2="82" stroke="#312F2F" stroke-width="1"/><path d="M 172 82 L 166.6 80.38 L 166.6 83.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="158" y1="120.11" x2="176" y2="88.93" stroke="#312F2F" stroke-width="1"/><path d="M 176 88.93 L 171.9 92.8 L 174.7 94.42 Z" fill="#312F2F" stroke="none"/>
-  <line x1="202" y1="120.11" x2="184" y2="88.93" stroke="#312F2F" stroke-width="1"/><path d="M 184 88.93 L 185.3 94.42 L 188.1 92.8 Z" fill="#312F2F" stroke="none"/>
-  <text x="180" y="140" font-size="10" fill="#312F2F" text-anchor="middle">div F &lt; 0</text>
-  <text x="180" y="156" font-size="9.5" fill="#636060" text-anchor="middle">sink</text>
-  <circle cx="296" cy="82" r="30" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.25"/>
-  <line x1="246" y1="57" x2="346" y2="57" stroke="#312F2F" stroke-width="1"/><path d="M 346 57 L 340.6 55.38 L 340.6 58.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="246" y1="67" x2="346" y2="67" stroke="#312F2F" stroke-width="1"/><path d="M 346 67 L 340.6 65.38 L 340.6 68.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="246" y1="77" x2="346" y2="77" stroke="#312F2F" stroke-width="1"/><path d="M 346 77 L 340.6 75.38 L 340.6 78.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="246" y1="87" x2="346" y2="87" stroke="#312F2F" stroke-width="1"/><path d="M 346 87 L 340.6 85.38 L 340.6 88.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="246" y1="97" x2="346" y2="97" stroke="#312F2F" stroke-width="1"/><path d="M 346 97 L 340.6 95.38 L 340.6 98.62 Z" fill="#312F2F" stroke="none"/>
-  <line x1="246" y1="107" x2="346" y2="107" stroke="#312F2F" stroke-width="1"/><path d="M 346 107 L 340.6 105.38 L 340.6 108.62 Z" fill="#312F2F" stroke="none"/>
-  <text x="296" y="140" font-size="10" fill="#312F2F" text-anchor="middle">div F = 0</text>
-  <text x="296" y="156" font-size="9.5" fill="#636060" text-anchor="middle">volume-preserving</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="196" viewBox="0 0 324 196" role="img" aria-labelledby="fig-title fig-desc" font-family="Geist, Inter, Helvetica, Arial, sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title id="fig-title">Source, sink and volume-preserving flow</title>
+<desc id="fig-desc">Three small regions with the same arrows: outward flow where the divergence is positive, inward flow where it is negative, and balanced through-flow where the divergence is zero.</desc>
+<circle cx="61" cy="65" r="18.85" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.2"/>
+<line x1="80.5" y1="65" x2="97.17" y2="65" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="102.5,65 96,67.73 96,62.27 102.5,65" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="74.79" y1="51.21" x2="86.58" y2="39.42" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="90.34,35.66 87.68,42.18 83.82,38.32 90.34,35.66" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="61" y1="45.5" x2="61" y2="28.83" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="61,23.5 63.73,30 58.27,30 61,23.5" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="47.21" y1="51.21" x2="35.42" y2="39.42" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="31.66,35.66 38.18,38.32 34.32,42.18 31.66,35.66" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="41.5" y1="65" x2="24.83" y2="65" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="19.5,65 26,62.27 26,67.73 19.5,65" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="47.21" y1="78.79" x2="35.42" y2="90.58" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="31.66,94.34 34.32,87.82 38.18,91.68 31.66,94.34" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="61" y1="84.5" x2="61" y2="101.17" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="61,106.5 58.27,100 63.73,100 61,106.5" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="74.79" y1="78.79" x2="86.58" y2="90.58" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="90.34,94.34 83.82,91.68 87.68,87.82 90.34,94.34" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<text x="61" y="132" font-size="9" fill="#636060" text-anchor="middle">outward:  div F &gt; 0</text>
+<circle cx="161" cy="65" r="18.85" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.2"/>
+<line x1="180.5" y1="65" x2="163.83" y2="65" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="158.5,65 165,62.27 165,67.73 158.5,65" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="174.79" y1="51.21" x2="163" y2="63" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="159.23,66.77 161.9,60.24 165.76,64.1 159.23,66.77" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="161" y1="45.5" x2="161" y2="62.17" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="161,67.5 158.27,61 163.73,61 161,67.5" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="147.21" y1="51.21" x2="159" y2="63" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="162.77,66.77 156.24,64.1 160.1,60.24 162.77,66.77" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="141.5" y1="65" x2="158.17" y2="65" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="163.5,65 157,67.73 157,62.27 163.5,65" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="147.21" y1="78.79" x2="159" y2="67" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="162.77,63.23 160.1,69.76 156.24,65.9 162.77,63.23" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="161" y1="84.5" x2="161" y2="67.83" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="161,62.5 163.73,69 158.27,69 161,62.5" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="174.79" y1="78.79" x2="163" y2="67" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="159.23,63.23 165.76,65.9 161.9,69.76 159.23,63.23" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<text x="161" y="132" font-size="9" fill="#636060" text-anchor="middle">inward:  div F &lt; 0</text>
+<circle cx="261" cy="65" r="18.85" fill="#E9E3E2" stroke="#312F2F" stroke-width="1.2"/>
+<line x1="225.25" y1="88.4" x2="235.93" y2="88.4" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="240.85,88.4 234.85,90.92 234.85,85.88 240.85,88.4" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="281.15" y1="88.4" x2="291.83" y2="88.4" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="296.75,88.4 290.75,90.92 290.75,85.88 296.75,88.4" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="225.25" y1="76.7" x2="235.93" y2="76.7" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="240.85,76.7 234.85,79.22 234.85,74.18 240.85,76.7" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="281.15" y1="76.7" x2="291.83" y2="76.7" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="296.75,76.7 290.75,79.22 290.75,74.18 296.75,76.7" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="225.25" y1="65" x2="235.93" y2="65" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="240.85,65 234.85,67.52 234.85,62.48 240.85,65" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="281.15" y1="65" x2="291.83" y2="65" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="296.75,65 290.75,67.52 290.75,62.48 296.75,65" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="225.25" y1="53.3" x2="235.93" y2="53.3" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="240.85,53.3 234.85,55.82 234.85,50.78 240.85,53.3" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="281.15" y1="53.3" x2="291.83" y2="53.3" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="296.75,53.3 290.75,55.82 290.75,50.78 296.75,53.3" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="225.25" y1="41.6" x2="235.93" y2="41.6" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="240.85,41.6 234.85,44.12 234.85,39.08 240.85,41.6" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<line x1="281.15" y1="41.6" x2="291.83" y2="41.6" stroke="#979797" stroke-width="1" stroke-linecap="round"/>
+<polygon points="296.75,41.6 290.75,44.12 290.75,39.08 296.75,41.6" fill="#979797" stroke="none" stroke-linejoin="round"/>
+<text x="261" y="69" font-size="11" fill="#636060" text-anchor="middle">=</text>
+<text x="261" y="132" font-size="9" fill="#636060" text-anchor="middle">through:  div F = 0</text>
 </svg>
